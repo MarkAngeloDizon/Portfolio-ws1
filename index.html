@@ -9,6 +9,9 @@
 <body>
 
     <header class="Header">
+        <section id="logo">
+            <img src="images/pic.jpg" alt="logo">
+        </section>
         <section id="Navigation">
             <nav id="nav-bar">
                 <a href="#Home">Home</a>
@@ -17,41 +20,70 @@
                 <a href="#Projects">Projects</a>
                 <a href="#Contacts">Contacts</a>
             </nav>
+            <section id="dark-mode-toggle">
+                <button onclick="toggleDarkMode()"> dark mode</button>
+                <button onclick="showInfo()">Show Info</button>
+            </section>
         </section>
     </header>
     <section id="Home">
         <div class="header">
-            <img src="images/IMG20250313172134@-1382775737.jpg" alt="">
-            <h1>Mark Angelo B. Dizon</h1>
-            <h2>Bachelor of Science in Information Technology</h2>
-            <p></p>
+            <section id="profile">
+                <img src="images/IMG20250313172134@-1382775737.jpg" alt="">
+            </section>
+            <section id="info">
+                <h1 class="Name">Mark Angelo B. Dizon</h1>
+                <h2>Bachelor of Science in Information Technology</h2>
+                <p>✉️ <b>Email Address:</b> brianacebelarmino@gmail.com</p>
+                <p>📞<b>Phone Number:</b> (+63) 0931 975 7263</p>
+                <p>📭<b>Facebook: Mark Angelo Dizon</b> <a href=""></a></p>
+            </section>
         </div>
     </section>
 
     <section id="About">
-        <div class="about-me">
-            <img src="" alt="">
-            <h1>About Me</h1>
-            <p>I'm Mark Angelo B. Dizon, I live in Zone 2 A Gayaban Surallah South Cotabato. I'm a 3rd year Student of Holy Child Central College inc. im 20 years old </p>
+        <div class="about">
+            <h1 >About Me</h1>
+            <section id="about-me">
+                <p>My name is Mark Angelo B. Dizon, a 20-year-old third-year Bachelor of Science in Information Technology (BSIT) student at Holy Child Central Colleges, Inc. I currently reside in Zone 2-A, Gayaban, Surallah, South Cotabato. I am a motivated and detail-oriented individual with a strong interest in web development, programming, and technology. I have a solid foundation in HTML, CSS, JavaScript, and responsive web design, and I enjoy building user-friendly and functional websites. I am eager to continue learning, develop my technical skills, and contribute to an organization where I can gain valuable experience while growing as a web developer.
+ </p>
+            </section>
         </div>
     </section>
 
     <section id="Skills">
-        <div class="skills">
-            <h1>My Skills</h1>
-            <ul class="skill">
-                <li>Computer Technician</li>
-                <li>Computer Literate</li>
-                <li>Microsoft Office</li>
-                <li>Programming</li>
-                <li>Sign language</li>
-            </ul>
-        </div>
+        <h1>My Skills</h1>
+                <div class="skills">
+                    <section id="skill1">
+                    <img src="images/ct.jpg" alt="ct">
+                    Computer Technician</section>
+                    <section id="skill2">
+                        <img src="images/cl.jpg" alt="computer literate">
+                        Computer Literate</section>
+                    <section id="skill3">
+                        <img src="images/ms.jpg" alt="microsoft office">
+                        Microsoft Office</section>
+                    <section id="skill4">
+                        <img src="images/prog.jpg" alt="programming">
+                        Programming</section>
+                    <section id="skill5">
+                        <img src="images/sa1.jpg" alt="sign language">
+                        Sign language</section>
+                </div>
     </section>
     <section id="Projects">
-        <div class="Projects">
-            <h1>My Projects</h1>
-        </div>   
+        <h1>My Projects</h1>
+            <div class="Projects">
+                
+                <section id="project1">
+                    <img src="images/Gemini_Generated_Image_h718mah718mah718.png" alt="project1">
+                    <p>Clinic File Management and Scheduling System</p>
+                </section>
+                <section id="project2">
+                    <img src="images/Gemini_Generated_Image_vgke6uvgke6uvgke.png" alt="project2">
+                    <p>Quiz Generating System</p>
+                </section>
+            </div>   
     </section>
 
     <section id="Contacts">
@@ -67,7 +99,12 @@
             @ 2026 Mark Angelo Dizon. All Rights Reserved.
         </footer>
     </section>
+    
+    <div id="extra-info" style="display:none; margin-top:10px;">
+        <p>Name: Mark Angelo B. Dizon </p>
+        <p>Email: brianacebelarmino@gmail.com</p>
+    </div>
 
-
+    <script src="script.js"></script>
 </body>
 </html>
