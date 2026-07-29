@@ -21,7 +21,7 @@
                 <a href="#Contacts">Contacts</a>
             </nav>
             <section id="dark-mode-toggle">
-                <button onclick="toggleDarkMode()"> dark mode</button>
+                <button onclick="toggleDarkMode()">Dark Mode</button>
                 <button onclick="showInfo()">Show Info</button>
             </section>
         </section>
@@ -29,7 +29,7 @@
     <section id="Home">
         <div class="header">
             <section id="profile">
-                <img src="images/IMG20250313172134@-1382775737.jpg" alt="">
+                <img src="images/IMG20250313172134@-1382775737.jpg" alt="Mark Angelo Dizon profile photo">
             </section>
             <section id="info">
                 <h1 class="Name">Mark Angelo B. Dizon</h1>
@@ -37,6 +37,10 @@
                 <p>✉️ <b>Email Address:</b> brianacebelarmino@gmail.com</p>
                 <p>📞<b>Phone Number:</b> (+63) 0931 975 7263</p>
                 <p>📭<b>Facebook: Mark Angelo Dizon</b> <a href=""></a></p>
+                            
+                <section id="Collab">
+                    <button onclick="showCollabInfo()">Collaborate</button>
+                </section>
             </section>
         </div>
     </section>
@@ -44,10 +48,16 @@
     <section id="About">
         <div class="about">
             <h1 >About Me</h1>
-            <section id="about-me">
-                <p>My name is Mark Angelo B. Dizon, a 20-year-old third-year Bachelor of Science in Information Technology (BSIT) student at Holy Child Central Colleges, Inc. I currently reside in Zone 2-A, Gayaban, Surallah, South Cotabato. I am a motivated and detail-oriented individual with a strong interest in web development, programming, and technology. I have a solid foundation in HTML, CSS, JavaScript, and responsive web design, and I enjoy building user-friendly and functional websites. I am eager to continue learning, develop my technical skills, and contribute to an organization where I can gain valuable experience while growing as a web developer.
- </p>
-            </section>
+            <div class="about-content">
+                <section id="about-profile">
+                    <img src="images/IMG20250313172134@-1382775737.jpg" alt="Mark Angelo Dizon profile photo">
+                </section>
+                <section id="about-me">
+                    <p>My name is Mark Angelo B. Dizon, a 20-year-old third-year Bachelor of Science in Information Technology (BSIT) student at Holy Child Central Colleges, Inc. I currently reside in Zone 2-A, Gayaban, Surallah, South Cotabato. I am a motivated and detail-oriented individual 
+                        with a strong interest in web development, programming, and technology. I have a solid foundation in HTML, CSS, JavaScript, and responsive web design, and I enjoy building user-friendly and functional websites. I am eager to continue learning, develop my technical skills, and contribute to an organization where I can gain valuable experience while growing as a web developer.
+                    </p>
+                </section>
+            </div>
         </div>
     </section>
 
@@ -91,7 +101,11 @@
             <h1>Contacts</h1>
             <p>✉️ <b>Email Address:</b> brianacebelarmino@gmail.com</p>
             <p>📞<b>Phone Number:</b> (+63) 0931 975 7263</p>
-            <p>📭<b>Facebook: </b> <a href=""></a></p>
+            <div class="contact-actions">
+                <a href="mailto:brianacebelarmino@gmail.com">Email Me</a>
+                <a href="tel:+639319757263">Call Me</a>
+                <a href="https://www.facebook.com/profile.php?id=61576314344377" target="_blank">Facebook</a>
+            </div>
         </div>
     </section>
     <section id="Footer">
